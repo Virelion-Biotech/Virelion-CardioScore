@@ -52,6 +52,9 @@ Python 3.10+ is required.
 
 ```bash
 pip install -e '.[dev,mixed]'
+
+# Optional plotting tools for validation scripts and visual analysis:
+pip install -e '.[visualization]'
 ```
 
 ## Usage
