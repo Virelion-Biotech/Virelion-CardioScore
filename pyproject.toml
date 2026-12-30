@@ -32,8 +32,6 @@ dependencies = [
     "numpy>=1.24",
     "pandas>=2.0",
     "scipy>=1.10",
-    "matplotlib>=3.7",
-    "seaborn>=0.12",
     "pyyaml>=6.0",
     "click>=8.1",
     "jinja2>=3.1",
@@ -41,6 +39,11 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+# Plotting libraries are used by optional validation/visualization scripts, not core scoring.
+visualization = [
+    "matplotlib>=3.7",
+    "seaborn>=0.12",
+]
 dev = [
     "pytest>=7.4",
     "openpyxl>=3.1",
